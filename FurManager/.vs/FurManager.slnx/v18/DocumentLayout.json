@@ -1,0 +1,254 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\repos\\WebApi\\FurManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{47911467-9471-E879-76A0-78429B8022E8}|FurManager\\FurManager.csproj|f:\\repos\\webapi\\furmanager\\furmanager\\furmanager.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{47911467-9471-E879-76A0-78429B8022E8}|FurManager\\FurManager.csproj|solutionrelative:furmanager\\furmanager.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47911467-9471-E879-76A0-78429B8022E8}|FurManager\\FurManager.csproj|f:\\repos\\webapi\\furmanager\\furmanager\\controllers\\furniturecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47911467-9471-E879-76A0-78429B8022E8}|FurManager\\FurManager.csproj|solutionrelative:furmanager\\controllers\\furniturecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A64CA405-59E0-E285-878D-A58F64E1A559}|FurManager.Core\\FurManager.Core.csproj|f:\\repos\\webapi\\furmanager\\furmanager.core\\models\\furniture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A64CA405-59E0-E285-878D-A58F64E1A559}|FurManager.Core\\FurManager.Core.csproj|solutionrelative:furmanager.core\\models\\furniture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47911467-9471-E879-76A0-78429B8022E8}|FurManager\\FurManager.csproj|f:\\repos\\webapi\\furmanager\\furmanager\\contracts\\furnitureresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47911467-9471-E879-76A0-78429B8022E8}|FurManager\\FurManager.csproj|solutionrelative:furmanager\\contracts\\furnitureresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47911467-9471-E879-76A0-78429B8022E8}|FurManager\\FurManager.csproj|f:\\repos\\webapi\\furmanager\\furmanager\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{47911467-9471-E879-76A0-78429B8022E8}|FurManager\\FurManager.csproj|solutionrelative:furmanager\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47911467-9471-E879-76A0-78429B8022E8}|FurManager\\FurManager.csproj|f:\\repos\\webapi\\furmanager\\furmanager\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{47911467-9471-E879-76A0-78429B8022E8}|FurManager\\FurManager.csproj|solutionrelative:furmanager\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47911467-9471-E879-76A0-78429B8022E8}|FurManager\\FurManager.csproj|f:\\repos\\webapi\\furmanager\\furmanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47911467-9471-E879-76A0-78429B8022E8}|FurManager\\FurManager.csproj|solutionrelative:furmanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43C3F68-8863-45A5-8AFC-D0A64FD5D981}|FurManager.Application\\FurManager.Application.csproj|f:\\repos\\webapi\\furmanager\\furmanager.application\\services\\furnitureservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43C3F68-8863-45A5-8AFC-D0A64FD5D981}|FurManager.Application\\FurManager.Application.csproj|solutionrelative:furmanager.application\\services\\furnitureservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{165500D1-0788-A609-3C64-585E5F7D7470}|FurManager.DataAccess\\FurManager.DataAccess.csproj|f:\\repos\\webapi\\furmanager\\furmanager.dataaccess\\repositories\\furnituresrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{165500D1-0788-A609-3C64-585E5F7D7470}|FurManager.DataAccess\\FurManager.DataAccess.csproj|solutionrelative:furmanager.dataaccess\\repositories\\furnituresrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A64CA405-59E0-E285-878D-A58F64E1A559}|FurManager.Core\\FurManager.Core.csproj|f:\\repos\\webapi\\furmanager\\furmanager.core\\abstractions\\ifurnituresrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A64CA405-59E0-E285-878D-A58F64E1A559}|FurManager.Core\\FurManager.Core.csproj|solutionrelative:furmanager.core\\abstractions\\ifurnituresrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47911467-9471-E879-76A0-78429B8022E8}|FurManager\\FurManager.csproj|f:\\repos\\webapi\\furmanager\\furmanager\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47911467-9471-E879-76A0-78429B8022E8}|FurManager\\FurManager.csproj|solutionrelative:furmanager\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{165500D1-0788-A609-3C64-585E5F7D7470}|FurManager.DataAccess\\FurManager.DataAccess.csproj|f:\\repos\\webapi\\furmanager\\furmanager.dataaccess\\furmanagerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{165500D1-0788-A609-3C64-585E5F7D7470}|FurManager.DataAccess\\FurManager.DataAccess.csproj|solutionrelative:furmanager.dataaccess\\furmanagerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{165500D1-0788-A609-3C64-585E5F7D7470}|FurManager.DataAccess\\FurManager.DataAccess.csproj|f:\\repos\\webapi\\furmanager\\furmanager.dataaccess\\entities\\furnitureentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{165500D1-0788-A609-3C64-585E5F7D7470}|FurManager.DataAccess\\FurManager.DataAccess.csproj|solutionrelative:furmanager.dataaccess\\entities\\furnitureentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{165500D1-0788-A609-3C64-585E5F7D7470}|FurManager.DataAccess\\FurManager.DataAccess.csproj|f:\\repos\\webapi\\furmanager\\furmanager.dataaccess\\configurations\\furnitureconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{165500D1-0788-A609-3C64-585E5F7D7470}|FurManager.DataAccess\\FurManager.DataAccess.csproj|solutionrelative:furmanager.dataaccess\\configurations\\furnitureconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FurManager",
+              "DocumentMoniker": "F:\\repos\\WebApi\\FurManager\\FurManager\\FurManager.csproj",
+              "RelativeDocumentMoniker": "FurManager\\FurManager.csproj",
+              "ToolTip": "F:\\repos\\WebApi\\FurManager\\FurManager\\FurManager.csproj",
+              "RelativeToolTip": "FurManager\\FurManager.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-06T11:40:17.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FurnitureResponse.cs",
+              "DocumentMoniker": "F:\\repos\\WebApi\\FurManager\\FurManager\\Contracts\\FurnitureResponse.cs",
+              "RelativeDocumentMoniker": "FurManager\\Contracts\\FurnitureResponse.cs",
+              "ToolTip": "F:\\repos\\WebApi\\FurManager\\FurManager\\Contracts\\FurnitureResponse.cs",
+              "RelativeToolTip": "FurManager\\Contracts\\FurnitureResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T10:51:39.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FurnitureController.cs",
+              "DocumentMoniker": "F:\\repos\\WebApi\\FurManager\\FurManager\\Controllers\\FurnitureController.cs",
+              "RelativeDocumentMoniker": "FurManager\\Controllers\\FurnitureController.cs",
+              "ToolTip": "F:\\repos\\WebApi\\FurManager\\FurManager\\Controllers\\FurnitureController.cs",
+              "RelativeToolTip": "FurManager\\Controllers\\FurnitureController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAkwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T10:47:25.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "F:\\repos\\WebApi\\FurManager\\FurManager\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "FurManager\\WeatherForecast.cs",
+              "ToolTip": "F:\\repos\\WebApi\\FurManager\\FurManager\\WeatherForecast.cs",
+              "RelativeToolTip": "FurManager\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T13:06:31.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "F:\\repos\\WebApi\\FurManager\\FurManager\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "FurManager\\appsettings.Development.json",
+              "ToolTip": "F:\\repos\\WebApi\\FurManager\\FurManager\\appsettings.Development.json",
+              "RelativeToolTip": "FurManager\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-28T12:38:31.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\repos\\WebApi\\FurManager\\FurManager\\appsettings.json",
+              "RelativeDocumentMoniker": "FurManager\\appsettings.json",
+              "ToolTip": "F:\\repos\\WebApi\\FurManager\\FurManager\\appsettings.json",
+              "RelativeToolTip": "FurManager\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-28T12:38:13.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\repos\\WebApi\\FurManager\\FurManager\\Program.cs",
+              "RelativeDocumentMoniker": "FurManager\\Program.cs",
+              "ToolTip": "F:\\repos\\WebApi\\FurManager\\FurManager\\Program.cs",
+              "RelativeToolTip": "FurManager\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T12:33:03.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IFurnituresRepositories.cs",
+              "DocumentMoniker": "F:\\repos\\WebApi\\FurManager\\FurManager.Core\\Abstractions\\IFurnituresRepositories.cs",
+              "RelativeDocumentMoniker": "FurManager.Core\\Abstractions\\IFurnituresRepositories.cs",
+              "ToolTip": "F:\\repos\\WebApi\\FurManager\\FurManager.Core\\Abstractions\\IFurnituresRepositories.cs",
+              "RelativeToolTip": "FurManager.Core\\Abstractions\\IFurnituresRepositories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T12:29:45.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Furniture.cs",
+              "DocumentMoniker": "F:\\repos\\WebApi\\FurManager\\FurManager.Core\\Models\\Furniture.cs",
+              "RelativeDocumentMoniker": "FurManager.Core\\Models\\Furniture.cs",
+              "ToolTip": "F:\\repos\\WebApi\\FurManager\\FurManager.Core\\Models\\Furniture.cs",
+              "RelativeToolTip": "FurManager.Core\\Models\\Furniture.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:13:19.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FurnitureService.cs",
+              "DocumentMoniker": "F:\\repos\\WebApi\\FurManager\\FurManager.Application\\Services\\FurnitureService.cs",
+              "RelativeDocumentMoniker": "FurManager.Application\\Services\\FurnitureService.cs",
+              "ToolTip": "F:\\repos\\WebApi\\FurManager\\FurManager.Application\\Services\\FurnitureService.cs",
+              "RelativeToolTip": "FurManager.Application\\Services\\FurnitureService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T10:30:45.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FurnituresRepositories.cs",
+              "DocumentMoniker": "F:\\repos\\WebApi\\FurManager\\FurManager.DataAccess\\Repositories\\FurnituresRepositories.cs",
+              "RelativeDocumentMoniker": "FurManager.DataAccess\\Repositories\\FurnituresRepositories.cs",
+              "ToolTip": "F:\\repos\\WebApi\\FurManager\\FurManager.DataAccess\\Repositories\\FurnituresRepositories.cs",
+              "RelativeToolTip": "FurManager.DataAccess\\Repositories\\FurnituresRepositories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:48:50.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FurManagerDbContext.cs",
+              "DocumentMoniker": "F:\\repos\\WebApi\\FurManager\\FurManager.DataAccess\\FurManagerDbContext.cs",
+              "RelativeDocumentMoniker": "FurManager.DataAccess\\FurManagerDbContext.cs",
+              "ToolTip": "F:\\repos\\WebApi\\FurManager\\FurManager.DataAccess\\FurManagerDbContext.cs",
+              "RelativeToolTip": "FurManager.DataAccess\\FurManagerDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:24:15.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FurnitureConfiguration.cs",
+              "DocumentMoniker": "F:\\repos\\WebApi\\FurManager\\FurManager.DataAccess\\Configurations\\FurnitureConfiguration.cs",
+              "RelativeDocumentMoniker": "FurManager.DataAccess\\Configurations\\FurnitureConfiguration.cs",
+              "ToolTip": "F:\\repos\\WebApi\\FurManager\\FurManager.DataAccess\\Configurations\\FurnitureConfiguration.cs",
+              "RelativeToolTip": "FurManager.DataAccess\\Configurations\\FurnitureConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:33:12.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FurnitureEntity.cs",
+              "DocumentMoniker": "F:\\repos\\WebApi\\FurManager\\FurManager.DataAccess\\Entities\\FurnitureEntity.cs",
+              "RelativeDocumentMoniker": "FurManager.DataAccess\\Entities\\FurnitureEntity.cs",
+              "ToolTip": "F:\\repos\\WebApi\\FurManager\\FurManager.DataAccess\\Entities\\FurnitureEntity.cs",
+              "RelativeToolTip": "FurManager.DataAccess\\Entities\\FurnitureEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:31:05.465Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

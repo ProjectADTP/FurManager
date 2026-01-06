@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="FurManager.Application/FurManager.Application.csproj" Id="e43c3f68-8863-45a5-8afc-d0a64fd5d981" />
+  <Project Path="FurManager.Core/FurManager.Core.csproj" />
+  <Project Path="FurManager.DataAccess/FurManager.DataAccess.csproj" />
+  <Project Path="FurManager/FurManager.csproj" />
+</Solution>

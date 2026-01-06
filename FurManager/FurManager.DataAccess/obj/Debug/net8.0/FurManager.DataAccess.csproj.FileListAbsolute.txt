@@ -1,0 +1,17 @@
+F:\repos\WebApi\FurManager\FurManager.DataAccess\bin\Debug\net8.0\FurManager.DataAccess.deps.json
+F:\repos\WebApi\FurManager\FurManager.DataAccess\bin\Debug\net8.0\FurManager.DataAccess.runtimeconfig.json
+F:\repos\WebApi\FurManager\FurManager.DataAccess\bin\Debug\net8.0\FurManager.DataAccess.dll
+F:\repos\WebApi\FurManager\FurManager.DataAccess\bin\Debug\net8.0\FurManager.DataAccess.pdb
+F:\repos\WebApi\FurManager\FurManager.DataAccess\bin\Debug\net8.0\FurManager.Core.dll
+F:\repos\WebApi\FurManager\FurManager.DataAccess\bin\Debug\net8.0\FurManager.Core.pdb
+F:\repos\WebApi\FurManager\FurManager.DataAccess\obj\Debug\net8.0\FurManager.DataAccess.csproj.AssemblyReference.cache
+F:\repos\WebApi\FurManager\FurManager.DataAccess\obj\Debug\net8.0\FurManager.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+F:\repos\WebApi\FurManager\FurManager.DataAccess\obj\Debug\net8.0\FurManager.DataAccess.AssemblyInfoInputs.cache
+F:\repos\WebApi\FurManager\FurManager.DataAccess\obj\Debug\net8.0\FurManager.DataAccess.AssemblyInfo.cs
+F:\repos\WebApi\FurManager\FurManager.DataAccess\obj\Debug\net8.0\FurManager.DataAccess.csproj.CoreCompileInputs.cache
+F:\repos\WebApi\FurManager\FurManager.DataAccess\obj\Debug\net8.0\FurManag.CB3E9743.Up2Date
+F:\repos\WebApi\FurManager\FurManager.DataAccess\obj\Debug\net8.0\FurManager.DataAccess.dll
+F:\repos\WebApi\FurManager\FurManager.DataAccess\obj\Debug\net8.0\refint\FurManager.DataAccess.dll
+F:\repos\WebApi\FurManager\FurManager.DataAccess\obj\Debug\net8.0\FurManager.DataAccess.pdb
+F:\repos\WebApi\FurManager\FurManager.DataAccess\obj\Debug\net8.0\FurManager.DataAccess.genruntimeconfig.cache
+F:\repos\WebApi\FurManager\FurManager.DataAccess\obj\Debug\net8.0\ref\FurManager.DataAccess.dll
